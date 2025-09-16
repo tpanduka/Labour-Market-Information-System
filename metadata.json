@@ -1,0 +1,5 @@
+{
+  "name": "Labour Market Information System Dashboard",
+  "description": "A web-based dashboard for visualizing labour market data, generating skill demand insights, and analyzing trends. It integrates with job classification systems and provides role-based analytics.",
+  "requestFramePermissions": []
+}
